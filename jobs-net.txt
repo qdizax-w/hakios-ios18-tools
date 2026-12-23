@@ -1,0 +1,4 @@
+/darwin/bin/net_test waitaddr en0 260 wait 2 show resolve www.google.com tcp www.google.com 80 fetch https://www.google.com/ reach www.google.com nwpath 5 &
+/darwin/bin/sound_test wait 75 tone 2 &
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 &
+/darwin/bin/rwtouch wait 185 open https://www.google.com/ wait 45 swipe 0.5 0.75 0.5 0.35 400 wait 15 open https://www.google.com/search?q=iphone wait 40 open https://en.wikipedia.org/wiki/IPhone wait 40 swipe 0.5 0.75 0.5 0.35 400 wait 10 open com.apple.Preferences &

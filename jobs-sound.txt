@@ -1,0 +1,2 @@
+/darwin/bin/sound_test wait 75 route tone 2 wait 3 system 1100 wait 2 system 1104 wait 2 system 4095 wait 2 haptic 0.6 wait 2 file /System/Library/PrivateFrameworks/ToneLibrary.framework/AlertTones/Classic/sms-received1.caf &
+/darwin/bin/sound_test springboard wait 90 system 1100 wait 1 system 1007 &

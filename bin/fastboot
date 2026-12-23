@@ -1,0 +1,7 @@
+#!/bin/bash
+# fastboot for this project's phone (its bootloader's serial or our loader's) only
+B=$(dirname "$(readlink -f "$0")"); R=$HOME/platform-tools/fastboot
+if [ "${1:-}" = devices ]; then "$R" devices | grep -F -f "$B/serials"; exit 0; fi
+for i in 1 2 3 4 5 6 7 8; do s=$("$R" devices | awk '{ print $1 }' | grep -Fxf "$B/serials" | head -1); [ -n "$s" ] && break; sleep 1; done
+[ -n "$s" ] || { echo "fastboot: this project's phone is not connected" >&2; exit 1; }
+exec "$R" -s "$s" "$@"

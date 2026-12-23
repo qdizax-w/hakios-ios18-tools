@@ -1,0 +1,4 @@
+/darwin/bin/stackof lockdownd 60 &
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 5 open com.apple.mobilenotes wait 60 swipe 0.5 0.999 0.5 0.45 250 &
+/darwin/bin/stackof MobileNotes 140 &
+/darwin/bin/stackof accountsd 146 &

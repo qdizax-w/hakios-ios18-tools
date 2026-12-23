@@ -1,0 +1,3 @@
+/darwin/bin/sound_test wait 75 route tone 2 wait 3 system 1100 wait 2 system 1104 wait 2 system 4095 wait 2 file /System/Library/Audio/UISounds/sms-received1.caf wait 2 tone 2 &
+/darwin/bin/sound_test springboard wait 95 system 1100 wait 1 system 1007 &
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 5 swipe 0.93 0.004 0.93 0.45 300 wait 14 drag 0.615 0.47 0.615 0.36 900 300 wait 6 drag 0.615 0.36 0.615 0.50 900 300 wait 8 swipe 0.3 0.95 0.3 0.4 250 wait 6 hold 0.5 0.72 1500 wait 8 tap 0.12 0.028 wait 10 tap 0.2 0.118 wait 14 tap 0.4 0.86 &

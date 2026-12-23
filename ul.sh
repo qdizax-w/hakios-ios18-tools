@@ -1,0 +1,1 @@
+export THEOS=$HOME/hakios/xnudeps/theos DARWIN_LD=$HOME/hakios/xnudeps/theos/toolchain/linux/iphone/bin/ld XNUDEPS=$HOME/hakios/xnudeps IOS=$HOME/hakios/ios18/fw OBJ=$HOME/hakios/ios18/obj LDID=$HOME/hakios/ios18/ldid DARWIN_SDK=$HOME/hakios/ios18/sdks/s/iPhoneOS16.5.sdk XNU_CLANG_DIR=/usr/bin DARWIN_BOARD=miatoll BUILD=22H352 LZFSE_LIB=$HOME/hakios/ios18/liblzfse.so

@@ -1,0 +1,2 @@
+/darwin/bin/metal_test --wait=70 --audit --loop=8 /darwin/lib/unity2025.metallib /darwin/lib/pride.metallib &
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 2 swipe 0.8 0.5 0.2 0.5 200 wait 2 swipe 0.2 0.5 0.8 0.5 200 wait 2 open com.apple.Preferences wait 5 swipe 0.5 0.8 0.5 0.3 200 wait 3 swipe 0.5 0.999 0.5 0.45 250 &

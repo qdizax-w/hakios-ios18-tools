@@ -1,0 +1,2 @@
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 38 open com.apple.Preferences wait 10 tap 0.3 0.424 wait 18 tap 0.3 0.53 wait 9 typeline /darwin/fw/network 2 wait 4 tap 0.874 0.885 &
+/darwin/bin/rwtouch wait 225 open https://www.google.com/ wait 28 open com.apple.Preferences wait 10 tap 0.84 0.406 wait 9 tap 0.84 0.406 wait 30 open https://en.wikipedia.org/wiki/Redmi &

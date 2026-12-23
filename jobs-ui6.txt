@@ -1,0 +1,8 @@
+/darwin/bin/sound_test wait 75 tone 2 &
+/darwin/bin/stackof accountsd 90 &
+/darwin/bin/stackof com.apple.mobilenotes.WidgetExtension 95 &
+/darwin/bin/stackof com.apple.mobilenotes.IntentsExtension 100 &
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 5 open com.apple.mobilenotes &
+/darwin/bin/stackof MobileNotes 130 &
+/darwin/bin/stackof accountsd 136 &
+/darwin/bin/stackof com.apple.mobilenotes.WidgetExtension 142 &

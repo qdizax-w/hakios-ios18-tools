@@ -1,0 +1,2 @@
+/darwin/bin/rwtouch wait 5 remote &
+/darwin/bin/rwtouch wait 95 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 &

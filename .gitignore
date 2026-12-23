@@ -1,0 +1,7 @@
+serials
+*.apfs
+*.img
+*.ipa
+*.bin
+wifi-network
+id_*

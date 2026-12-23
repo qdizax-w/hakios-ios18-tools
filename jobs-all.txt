@@ -1,0 +1,2 @@
+/darwin/bin/rwtouch wait 5 remote &
+/darwin/bin/mem 24 30 &

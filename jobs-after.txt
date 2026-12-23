@@ -1,0 +1,2 @@
+/darwin/bin/rwtouch wait 5
+/darwin/bin/torch_test 3

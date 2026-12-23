@@ -1,0 +1,3 @@
+/darwin/bin/stackof lockdownd 25 &
+/darwin/bin/stackof lockdownd 70 &
+/darwin/bin/stackof MobileGestaltHelper 75 &

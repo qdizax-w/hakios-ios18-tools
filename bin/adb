@@ -1,0 +1,7 @@
+#!/bin/bash
+# adb for this project's phone only (serials beside this file): another phone on the cable is not seen and never told anything
+B=$(dirname "$(readlink -f "$0")"); R=$HOME/platform-tools/adb
+if [ "${1:-}" = devices ]; then "$R" devices | awk -F'\t' -v f="$B/serials" 'BEGIN { while ((getline l < f) > 0) ok[l] = 1 } NR == 1 || ($1 in ok)'; exit; fi
+s=$("$R" devices | awk -F'\t' 'NF == 2 { print $1 }' | grep -Fxf "$B/serials" | head -1)
+[ -n "$s" ] || { echo "adb: this project's phone is not connected" >&2; exit 1; }
+exec "$R" -s "$s" "$@"

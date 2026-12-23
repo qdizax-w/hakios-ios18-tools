@@ -1,0 +1,1 @@
+/darwin/bin/rwtouch wait 95 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 3 open prefs:root=Wallpaper wait 30 notify com.darwin.lock wait 4 button lock wait 3 hold 0.5 0.45 1600 wait 12 tap 0.88 0.93 &

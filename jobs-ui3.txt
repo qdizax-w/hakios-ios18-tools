@@ -1,0 +1,4 @@
+/darwin/bin/sound_test wait 75 tone 2 wait 3 system 1100 wait 2 system 1104 wait 2 system 4095 &
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 5 swipe 0.93 0.004 0.93 0.45 300 wait 10 drag 0.6 0.47 0.6 0.38 900 300 wait 5 drag 0.6 0.38 0.6 0.51 900 300 wait 5 drag 0.6 0.51 0.6 0.44 900 300 wait 5 tap 0.5 0.92 &
+/darwin/bin/rwtouch wait 150 open com.apple.Preferences wait 10 tap 0.3 0.424 wait 40 swipe 0.5 0.999 0.5 0.45 250 &
+/darwin/bin/rwtouch wait 210 hold 0.5 0.72 1500 wait 7 tap 0.12 0.028 wait 8 tap 0.2 0.118 wait 14 tap 0.4 0.86 &

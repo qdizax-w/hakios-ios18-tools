@@ -1,0 +1,4 @@
+#!/bin/bash
+# p18 COMMAND: a command on the phone over SSH, its PATH the prefix's (H: the address, else kept in jb/ssh/host)
+D=$HOME/hakios/ios18/jb/ssh; H=${H:-$(cat $D/host)}
+exec ssh -i $D/id_ed25519 -p 2222 -o StrictHostKeyChecking=accept-new -o UserKnownHostsFile=$D/known -o ConnectTimeout=8 -o BatchMode=yes root@$H "export PATH=/var/jb/usr/bin:/var/jb/usr/sbin:/var/jb/bin:/usr/bin:/bin:/usr/sbin:/sbin:/darwin/bin; $*"

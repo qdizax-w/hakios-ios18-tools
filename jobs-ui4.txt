@@ -1,0 +1,4 @@
+/darwin/bin/sound_test wait 75 tone 2 wait 3 system 1100 &
+/darwin/bin/rwtouch wait 100 notify com.darwin.unlock wait 4 tap 0.309 0.5835 wait 3 tap 0.309 0.5835 wait 5 swipe 0.93 0.004 0.93 0.45 300 wait 10 tap 0.195 0.588 wait 5 tap 0.195 0.588 wait 5 tap 0.5 0.92 &
+/darwin/bin/rwtouch wait 145 open com.apple.mobilenotes wait 20 swipe 0.5 0.999 0.5 0.45 250 &
+/darwin/bin/rwtouch wait 185 hold 0.5 0.72 1500 wait 7 tap 0.14 0.032 wait 7 tap 0.2 0.143 wait 14 tap 0.385 0.86 wait 25 tap 0.5 0.3 wait 6 tap 0.86 0.032 &
